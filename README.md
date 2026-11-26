@@ -91,3 +91,19 @@ https://ckzy.me/api.php/provide/vod/
 http://fhapi9.com/api.php/provide/vod/
 
 
+https://thzy1.me/api.php/provide/vod/
+
+
+https://xingba222.com/api.php/provide/vod/
+
+
+https://jkunzyapi.com/api.php/provide/vod/
+
+
+https://apidanaizi.com/api.php/provide/vod/
+
+
+http://5151md.me/api.php/provide/vod/
+
+
+https://shayuapi.com/api.php/provide/vod/
